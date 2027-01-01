@@ -30,23 +30,20 @@ function App() {
   
     return (
       <div className='index'>
-      <head>
-          <title>Portfolio Backtester</title>
-      </head>
         <h1>Portfolio Backtester</h1>
         <p>Input a stock portfolio below with each stock's respective allocation and a start and end date to see how it performs.</p>
         <br/>
         <br/>
         <form action="localhost:8000" method="post" onSubmit={submit}>
-            <label for="start"><b>Starting date </b></label>
+            <label htmlFor="start"><b>Starting date </b></label>
             <input type="month" id="start" name="start" required/>
             <br />
             <br />
-            <label for="end"><b>Ending date </b></label>
+            <label htmlFor="end"><b>Ending date </b></label>
             <input type="month" id="end" name="end" required/>
             <br />
             <br />
-            <label for="bench"><b>Benchmark </b></label>
+            <label htmlFor="bench"><b>Benchmark </b></label>
             <input type="text" id="bench" name="bench"/>
             <br />
             <h2><b>Portfolio Holdings</b></h2>
@@ -71,7 +68,7 @@ function App() {
               )
             })}
             <br />
-            <button onClick={addFields}>Add another ticker</button>
+            <button type="button" onClick={addFields}>Add another ticker</button>
             <br />
             <br />
             <button type="submit">Compare</button>
